@@ -122,14 +122,15 @@ nav a{display:flex;align-items:center;min-height:44px;padding:0 clamp(10px,2vw,1
 #desk{position:relative;flex:1;min-height:0}
 #book{position:absolute;left:50%;perspective:1600px;color:#2b1a12}
 #book>*{position:absolute;inset:0;border-radius:3px 12px 12px 3px}
-#page{background:var(--milk) repeating-linear-gradient(transparent 0 27px,#cfc4a4 27px 28px);box-shadow:8px 10px 0 #0003,0 0 0 6px #b23a20;padding:clamp(16px,6%,34px);display:flex;flex-direction:column;gap:12px;justify-content:center;font-size:clamp(15px,1.25vw,17px);line-height:1.42}
+#page{background:var(--milk) repeating-linear-gradient(transparent 0 27px,#cfc4a4 27px 28px);box-shadow:8px 10px 0 #0003,0 0 0 6px #b23a20;padding:28px clamp(16px,6%,34px) 0;display:flex;flex-direction:column;font-size:clamp(15px,1.25vw,17px);line-height:28px}#page h3,#page li b{line-height:28px}#page ul{padding:28px 0 14px!important}@media(min-width:900px) and (min-height:860px){#page{padding-top:56px}#page p{margin-top:28px}}
 #page h3{font-size:clamp(23px,2.3vw,34px);color:#b23a20}#page ul{list-style:none;padding:0;margin:0;font-weight:500}#page li b{font-family:var(--disp);font-size:1.12em;color:#b23a20}
 #page .btn{background:#b23a20;color:#fff;align-self:flex-start;padding:0 18px;font-size:16px}
 #cov{transform-origin:0 50%;transform-style:preserve-3d;pointer-events:none}#cov>*{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;backface-visibility:hidden}#cov div{background:#f0e2c3;transform:rotateY(180deg);box-shadow:inset 0 0 0 8px #b23a20;display:grid;place-items:center;text-align:center;padding:12%;font:800 clamp(20px,2.3vw,34px)/1.1 var(--disp);color:#b23a20}
 @media(min-width:900px){#studio .pin{align-items:center}#studio h2{font-size:clamp(36px,4vw,54px)}#desk{width:100%}}
+@media(max-height:660px){#page{padding:0 14px;font-size:14px;line-height:21px;background-image:repeating-linear-gradient(transparent 0 20px,#cfc4a4 20px 21px)}#page h3{font-size:20px;line-height:21px;padding-top:21px}#page li b{line-height:21px;font-size:1em}#page ul{padding:21px 0 10px!important}}
 </style>
 <section id="studio" data-sc><div class="pin"><h2>I founded Southie’s Studio.</h2>
-<div id="desk"><div id="book"><div id="page"><h3>Around one table</h3><p>It started in a one-room apartment in Mumbai. Today we’re a team in Kochi, and I lead performance and web.</p><ul><li><b>Grow</b> ads and social media</li><li><b>Make</b> shoots, content and motion</li><li><b>Build</b> websites, software and SaaS</li></ul><a class="btn" href="https://www.southies.studio" target="_blank" rel="noopener">Open southies.studio</a></div><div id="cov"><img src="cover.webp" alt="Southie’s Studio notebook cover: We build brands. Then run them."><div>We build brands. Then run them.</div></div></div><div class="spot"></div></div></div></section>
+<div id="desk"><div id="book"><div id="page"><h3>Around one table</h3><p>It started in an apartment in Mumbai. Today we’re a team in Kochi, and I lead performance and web.</p><ul><li><b>Grow</b> ads and social media</li><li><b>Make</b> shoots, content and motion</li><li><b>Build</b> websites, software and SaaS</li></ul><a class="btn" href="https://www.southies.studio" target="_blank" rel="noopener">Open southies.studio</a></div><div id="cov"><img src="cover.webp" alt="Southie’s Studio notebook cover: We build brands. Then run them."><div>We build brands. Then run them.</div></div></div><div class="spot"></div></div></div></section>
 
 <style>
 #talk{position:relative;background:var(--sun);overflow:clip;padding-top:70px;padding-bottom:40px}
