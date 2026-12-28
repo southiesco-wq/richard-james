@@ -11,4 +11,6 @@ Plain HTML, CSS and JavaScript in `index.html`, with no build step. To preview i
 - `cover.webp`: the studio notebook
 - `og.jpg`: link preview image
 
-Fonts are Gabarito and Instrument Sans, both under the SIL Open Font License.
+- `hills.webp`, `dusk.webp`, `silk.webp`: original rendered backgrounds
+
+Fonts are Italiana, Bodoni Moda (numerals), Pinyon Script and Montserrat, all under the SIL Open Font License.
